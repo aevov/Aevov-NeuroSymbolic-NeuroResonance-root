@@ -4,6 +4,16 @@ Note: This is a proof-of-concept system and has not been thoroughly tested. It w
 
 This repository contains a suite of WordPress plugins designed for advanced pattern recognition, synchronization, and analysis. The system is built around a core engine called "BLOOM" and is extended by the "Aevov Pattern Sync Protocol" and managed through "APS Tools."
 
+## Position Layer
+
+This repository is the parent provenance record from which the framework descends. The position they rest on is published as seven papers in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record names Ifá cosmology as the root, and
+the same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the conditions, and [aevov/ResonancePhysics](https://github.com/aevov/ResonancePhysics) states the
+physics those conditions grade. This repository states a plugin architecture and a proof-of-concept engine, and
+adds no premise to the position.
+
 ## Plugins
 
 This project consists of three main plugins:
